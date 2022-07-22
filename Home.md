@@ -1,3 +1,5 @@
+**Documentation of the PL/SQL programming course.**
+
 **The repository contains scripts written in the PL/SQL programming language.**
 
 File descriptions are presented in the table below::
